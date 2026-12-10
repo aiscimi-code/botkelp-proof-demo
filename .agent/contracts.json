@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "contracts": [
+    {
+      "component": "nextjs-base",
+      "version": "2.1.0",
+      "provides": [
+        "framework"
+      ],
+      "requires": [],
+      "conflictsWith": [],
+      "compatibility": {
+        "nextjs": ">=16 <17",
+        "react": ">=19 <20"
+      },
+      "environment": [],
+      "dependencies": [
+        "next",
+        "react",
+        "react-dom"
+      ]
+    },
+    {
+      "component": "tailwind",
+      "version": "2.0.0",
+      "provides": [
+        "styling"
+      ],
+      "requires": [
+        "nextjs-base"
+      ],
+      "conflictsWith": [],
+      "compatibility": {
+        "nextjs": ">=16 <17",
+        "react": ">=19 <20"
+      },
+      "environment": [],
+      "dependencies": []
+    },
+    {
+      "component": "supabase-client",
+      "version": "2.0.0",
+      "provides": [
+        "database",
+        "authentication"
+      ],
+      "requires": [
+        "nextjs-base"
+      ],
+      "conflictsWith": [],
+      "compatibility": {
+        "nextjs": ">=16 <17",
+        "react": ">=19 <20",
+        "supabase_ssr": ">=0.12 <1"
+      },
+      "environment": [
+        "NEXT_PUBLIC_SUPABASE_URL",
+        "NEXT_PUBLIC_SUPABASE_ANON_KEY"
+      ],
+      "dependencies": [
+        "@supabase/ssr",
+        "@supabase/supabase-js"
+      ]
+    },
+    {
+      "component": "navbar",
+      "version": "1.0.0",
+      "provides": [
+        "navigation"
+      ],
+      "requires": [
+        "tailwind"
+      ],
+      "conflictsWith": [],
+      "compatibility": {
+        "nextjs": ">=16 <17",
+        "react": ">=19 <20"
+      },
+      "environment": [],
+      "dependencies": []
+    },
+    {
+      "component": "stripe",
+      "version": "1.0.0",
+      "provides": [
+        "payments",
+        "billing"
+      ],
+      "requires": [
+        "nextjs-base"
+      ],
+      "conflictsWith": [],
+      "compatibility": {
+        "nextjs": ">=16 <17",
+        "react": ">=19 <20"
+      },
+      "environment": [
+        "STRIPE_SECRET_KEY",
+        "STRIPE_WEBHOOK_SECRET",
+        "NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY",
+        "STRIPE_PRICE_ID"
+      ],
+      "dependencies": [
+        "stripe",
+        "@stripe/stripe-js"
+      ]
+    }
+  ]
+}

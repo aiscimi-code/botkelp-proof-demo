@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "tasks": {
+    "edit_app_shell": {
+      "summary": "Root layout, home page, and package.json",
+      "files": [
+        ".github/workflows/ci.yml",
+        ".gitignore",
+        "README.md",
+        "app/layout.tsx",
+        "app/page.tsx",
+        "eslint.config.mjs",
+        "lib/env.ts",
+        "next-env.d.ts",
+        "next.config.ts",
+        "package.json",
+        "tests/env.test.ts",
+        "tsconfig.json",
+        "vitest.config.mts"
+      ],
+      "components": [
+        "nextjs-base"
+      ]
+    },
+    "work_on_ui": {
+      "summary": "Global CSS, Tailwind, and UI primitives",
+      "files": [
+        "app/globals.css",
+        "components/checkout-button.tsx",
+        "components/navbar.tsx",
+        "components/supabase-provider.tsx",
+        "postcss.config.mjs"
+      ],
+      "components": [
+        "tailwind"
+      ]
+    },
+    "work_on_database": {
+      "summary": "Database client, schema, and queries",
+      "files": [
+        "components/supabase-provider.tsx",
+        "lib/supabase/client.ts",
+        "lib/supabase/server.ts"
+      ],
+      "components": [
+        "supabase-client"
+      ]
+    },
+    "work_on_auth": {
+      "summary": "Sessions, sign-in, and protected routes",
+      "files": [
+        "components/supabase-provider.tsx",
+        "lib/supabase/client.ts",
+        "lib/supabase/server.ts"
+      ],
+      "components": [
+        "supabase-client"
+      ]
+    },
+    "work_on_navigation": {
+      "summary": "Work related to navigation",
+      "files": [
+        "components/navbar.tsx"
+      ],
+      "components": [
+        "navbar"
+      ]
+    },
+    "work_on_billing": {
+      "summary": "Checkout, webhooks, and billing",
+      "files": [
+        "app/api/checkout/route.ts",
+        "app/api/webhooks/stripe/route.ts",
+        "components/checkout-button.tsx",
+        "lib/stripe.ts"
+      ],
+      "components": [
+        "stripe"
+      ]
+    }
+  }
+}

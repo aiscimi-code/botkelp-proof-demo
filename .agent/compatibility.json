@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-12-10T20:19:26.645Z",
+  "scaffold": {
+    "profile": "minimal",
+    "schema_version": 1
+  },
+  "component_versions": {
+    "nextjs-base": "2.1.0",
+    "tailwind": "2.0.0",
+    "supabase-client": "2.0.0",
+    "navbar": "1.0.0",
+    "stripe": "1.0.0"
+  },
+  "compatible_with": {
+    "nextjs-base": {
+      "nextjs": ">=16 <17",
+      "react": ">=19 <20"
+    },
+    "tailwind": {
+      "nextjs": ">=16 <17",
+      "react": ">=19 <20"
+    },
+    "supabase-client": {
+      "nextjs": ">=16 <17",
+      "react": ">=19 <20",
+      "supabase_ssr": ">=0.12 <1"
+    },
+    "navbar": {
+      "nextjs": ">=16 <17",
+      "react": ">=19 <20"
+    },
+    "stripe": {
+      "nextjs": ">=16 <17",
+      "react": ">=19 <20"
+    }
+  }
+}

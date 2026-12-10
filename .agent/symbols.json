@@ -1,0 +1,89 @@
+{
+  "app/api/checkout/route.ts": {
+    "exports": [
+      "POST"
+    ]
+  },
+  "app/api/webhooks/stripe/route.ts": {
+    "exports": [
+      "POST"
+    ]
+  },
+  "app/layout.tsx": {
+    "exports": [
+      "RootLayout",
+      "metadata"
+    ]
+  },
+  "app/page.tsx": {
+    "exports": [
+      "Home"
+    ]
+  },
+  "components/checkout-button.tsx": {
+    "exports": [
+      "CheckoutButton"
+    ]
+  },
+  "components/navbar.tsx": {
+    "exports": [
+      "Navbar"
+    ]
+  },
+  "components/supabase-provider.tsx": {
+    "exports": [
+      "SupabaseProvider",
+      "useSupabase"
+    ]
+  },
+  "eslint.config.mjs": {
+    "exports": [
+      "eslintConfig"
+    ]
+  },
+  "lib/env.ts": {
+    "exports": [
+      "EnvSource",
+      "MissingEnvError",
+      "isPlaceholder",
+      "optionalEnv",
+      "requireEnv"
+    ]
+  },
+  "lib/stripe.ts": {
+    "exports": [
+      "stripe"
+    ]
+  },
+  "lib/supabase/client.ts": {
+    "exports": [
+      "createClient"
+    ]
+  },
+  "lib/supabase/server.ts": {
+    "exports": [
+      "createClient"
+    ]
+  },
+  "next-env.d.ts": {
+    "exports": []
+  },
+  "next.config.ts": {
+    "exports": [
+      "nextConfig"
+    ]
+  },
+  "postcss.config.mjs": {
+    "exports": [
+      "config"
+    ]
+  },
+  "tests/env.test.ts": {
+    "exports": []
+  },
+  "vitest.config.mts": {
+    "exports": [
+      "defineConfig"
+    ]
+  }
+}

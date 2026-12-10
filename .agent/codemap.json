@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "directories": [
+    {
+      "path": ".env.example",
+      "purpose": "Project files",
+      "files": [
+        ".env.example"
+      ]
+    },
+    {
+      "path": ".github/workflows",
+      "purpose": "CI workflows",
+      "files": [
+        ".github/workflows/ci.yml"
+      ]
+    },
+    {
+      "path": ".gitignore",
+      "purpose": "Project files",
+      "files": [
+        ".gitignore"
+      ]
+    },
+    {
+      "path": "app",
+      "purpose": "App Router pages and layouts",
+      "files": [
+        "app/globals.css",
+        "app/layout.tsx",
+        "app/page.tsx"
+      ]
+    },
+    {
+      "path": "app/api",
+      "purpose": "HTTP/API routes",
+      "files": [
+        "app/api/checkout/route.ts",
+        "app/api/webhooks/stripe/route.ts"
+      ]
+    },
+    {
+      "path": "components",
+      "purpose": "UI components",
+      "files": [
+        "components/checkout-button.tsx",
+        "components/navbar.tsx",
+        "components/supabase-provider.tsx"
+      ]
+    },
+    {
+      "path": "eslint.config.mjs",
+      "purpose": "Project files",
+      "files": [
+        "eslint.config.mjs"
+      ]
+    },
+    {
+      "path": "lib",
+      "purpose": "Shared clients and utilities",
+      "files": [
+        "lib/env.ts"
+      ]
+    },
+    {
+      "path": "lib/stripe",
+      "purpose": "Stripe billing",
+      "files": [
+        "lib/stripe.ts"
+      ]
+    },
+    {
+      "path": "lib/supabase",
+      "purpose": "Supabase clients",
+      "files": [
+        "lib/supabase/client.ts",
+        "lib/supabase/server.ts"
+      ]
+    },
+    {
+      "path": "next-env.d.ts",
+      "purpose": "Project files",
+      "files": [
+        "next-env.d.ts"
+      ]
+    },
+    {
+      "path": "next.config.ts",
+      "purpose": "Project files",
+      "files": [
+        "next.config.ts"
+      ]
+    },
+    {
+      "path": "package.json",
+      "purpose": "Project files",
+      "files": [
+        "package.json"
+      ]
+    },
+    {
+      "path": "postcss.config.mjs",
+      "purpose": "Project files",
+      "files": [
+        "postcss.config.mjs"
+      ]
+    },
+    {
+      "path": "README.md",
+      "purpose": "Project files",
+      "files": [
+        "README.md"
+      ]
+    },
+    {
+      "path": "tests",
+      "purpose": "Project files",
+      "files": [
+        "tests/env.test.ts"
+      ]
+    },
+    {
+      "path": "tsconfig.json",
+      "purpose": "Project files",
+      "files": [
+        "tsconfig.json"
+      ]
+    },
+    {
+      "path": "vitest.config.mts",
+      "purpose": "Project files",
+      "files": [
+        "vitest.config.mts"
+      ]
+    }
+  ]
+}

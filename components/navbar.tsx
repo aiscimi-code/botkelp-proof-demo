@@ -1,0 +1,23 @@
+import Link from 'next/link';
+
+const LINKS = [
+  { href: '/', label: 'Home' },
+  { href: '/login', label: 'Sign in' },
+];
+
+export function Navbar() {
+  return (
+    <nav className="flex items-center justify-between border-b border-slate-200 px-6 py-4">
+      <span className="text-lg font-semibold">botkelp-template</span>
+      <ul className="flex gap-4">
+        {LINKS.map((link) => (
+          <li key={link.href}>
+            <Link href={link.href} className="text-sm text-slate-600 hover:text-slate-900">
+              {link.label}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  );
+}

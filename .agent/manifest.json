@@ -1,0 +1,131 @@
+{
+  "schema": "https://www.botkelp.com/schemas/agent-manifest.v1.json",
+  "project": "botkelp-template",
+  "generated_at": "2026-12-10T20:19:26.645Z",
+  "scaffold": {
+    "profile": "minimal",
+    "schema_version": 1,
+    "components": [
+      {
+        "id": "nextjs-base",
+        "version": "2.1.0"
+      },
+      {
+        "id": "tailwind",
+        "version": "2.0.0"
+      },
+      {
+        "id": "supabase-client",
+        "version": "2.0.0"
+      },
+      {
+        "id": "navbar",
+        "version": "1.0.0"
+      },
+      {
+        "id": "stripe",
+        "version": "1.0.0"
+      }
+    ]
+  },
+  "entrypoints": [
+    "app"
+  ],
+  "domains": {
+    "app": {
+      "path": "app/layout.tsx",
+      "files": 13,
+      "entrypoints": [
+        "RootLayout",
+        "metadata",
+        "Home",
+        "eslintConfig",
+        "EnvSource",
+        "MissingEnvError",
+        "isPlaceholder",
+        "optionalEnv"
+      ],
+      "depends_on": [],
+      "summary": "Root layout, home page, and package.json"
+    },
+    "ui": {
+      "path": "app/globals.css",
+      "files": 5,
+      "entrypoints": [
+        "CheckoutButton",
+        "Navbar",
+        "SupabaseProvider",
+        "useSupabase",
+        "config"
+      ],
+      "depends_on": [],
+      "summary": "Global CSS, Tailwind, and UI primitives"
+    },
+    "database": {
+      "path": "lib/supabase",
+      "files": 3,
+      "entrypoints": [
+        "SupabaseProvider",
+        "useSupabase",
+        "createClient",
+        "createClient"
+      ],
+      "depends_on": [],
+      "summary": "Database client, schema, and queries"
+    },
+    "auth": {
+      "path": "lib/supabase",
+      "files": 3,
+      "entrypoints": [
+        "SupabaseProvider",
+        "useSupabase",
+        "createClient",
+        "createClient"
+      ],
+      "depends_on": [
+        "database",
+        "middleware"
+      ],
+      "summary": "Sessions, sign-in, and protected routes"
+    },
+    "navigation": {
+      "path": "components",
+      "files": 1,
+      "entrypoints": [
+        "Navbar"
+      ],
+      "depends_on": [],
+      "summary": "Work related to navigation"
+    },
+    "billing": {
+      "path": "lib/stripe",
+      "files": 4,
+      "entrypoints": [
+        "POST",
+        "CheckoutButton",
+        "stripe"
+      ],
+      "depends_on": [
+        "database"
+      ],
+      "summary": "Checkout, webhooks, and billing"
+    }
+  },
+  "maps": {
+    "architecture": ".agent/architecture.md",
+    "compatibility": ".agent/compatibility.json",
+    "substitutions": ".agent/substitutions.json",
+    "code": ".agent/codemap.json",
+    "symbols": ".agent/symbols.json",
+    "contracts": ".agent/contracts.json",
+    "tasks": ".agent/taskmap.json",
+    "invariants": ".agent/invariants.md"
+  },
+  "next": [
+    "AI_README.md",
+    ".agent/substitutions.json",
+    ".agent/architecture.md",
+    ".agent/invariants.md"
+  ],
+  "principle": "Start here. Descend one map at a time. Do not load the whole tree."
+}

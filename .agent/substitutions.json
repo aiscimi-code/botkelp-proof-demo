@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "marker": "REPLACE_ME",
+  "instruction": "Copy .env.example to .env.local. Placeholders already let `npm run build` prerender. Replace every required item before deploy. Never commit secrets.",
+  "items": [
+    {
+      "id": "displayName",
+      "kind": "site",
+      "secret": false,
+      "required": false,
+      "placeholder": "botkelp-template",
+      "files": [
+        "package.json",
+        "app/layout.tsx"
+      ],
+      "why": "Human-facing name, already set from projectName. Change if the public brand differs."
+    },
+    {
+      "id": "NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY",
+      "kind": "env",
+      "secret": false,
+      "required": true,
+      "placeholder": "REPLACE_ME",
+      "files": [
+        ".env.example"
+      ],
+      "why": "Public, but unique to this project. Replace REPLACE_ME before deploy."
+    },
+    {
+      "id": "NEXT_PUBLIC_SUPABASE_ANON_KEY",
+      "kind": "env",
+      "secret": false,
+      "required": true,
+      "placeholder": "REPLACE_ME",
+      "files": [
+        ".env.example",
+        "lib/supabase/client.ts",
+        "lib/supabase/server.ts"
+      ],
+      "why": "Public, but unique to this project. Replace REPLACE_ME before deploy."
+    },
+    {
+      "id": "NEXT_PUBLIC_SUPABASE_URL",
+      "kind": "env",
+      "secret": false,
+      "required": true,
+      "placeholder": "https://REPLACE_ME.example.invalid",
+      "files": [
+        ".env.example",
+        "lib/supabase/client.ts",
+        "lib/supabase/server.ts"
+      ],
+      "why": "Public, but unique to this project. Replace https://REPLACE_ME.example.invalid before deploy."
+    },
+    {
+      "id": "STRIPE_PRICE_ID",
+      "kind": "env",
+      "secret": true,
+      "required": true,
+      "placeholder": "REPLACE_ME",
+      "files": [
+        ".env.example",
+        "app/api/checkout/route.ts"
+      ],
+      "why": "Server-only. Placeholder lets the project build. Put the real value in .env.local; never commit it."
+    },
+    {
+      "id": "STRIPE_SECRET_KEY",
+      "kind": "env",
+      "secret": true,
+      "required": true,
+      "placeholder": "REPLACE_ME",
+      "files": [
+        ".env.example",
+        "lib/stripe.ts"
+      ],
+      "why": "Server-only. Placeholder lets the project build. Put the real value in .env.local; never commit it."
+    },
+    {
+      "id": "STRIPE_WEBHOOK_SECRET",
+      "kind": "env",
+      "secret": true,
+      "required": true,
+      "placeholder": "REPLACE_ME",
+      "files": [
+        ".env.example",
+        "app/api/webhooks/stripe/route.ts"
+      ],
+      "why": "Server-only. Placeholder lets the project build. Put the real value in .env.local; never commit it."
+    }
+  ]
+}
