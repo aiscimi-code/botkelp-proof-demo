@@ -5,13 +5,14 @@
  * Verified 2026-09-06.
  */
 import { NextResponse } from 'next/server';
-import { stripe } from '@/lib/stripe';
+import { getStripe } from '@/lib/stripe';
+import { requireEnv } from '@/lib/env';
 
-export async function POST() {
-  const origin = process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000';
-  const session = await stripe.checkout.sessions.create({
+export async function POST(req: Request) {
+  const origin = req.headers.get('origin') ?? requireEnv('NEXT_PUBLIC_SITE_URL');
+  const session = await getStripe().checkout.sessions.create({
     mode: 'payment',
-    line_items: [{ price: process.env.STRIPE_PRICE_ID as string, quantity: 1 }],
+    line_items: [{ price: requireEnv('STRIPE_PRICE_ID'), quantity: 1 }],
     success_url: `${origin}/?checkout=success&session_id={CHECKOUT_SESSION_ID}`,
     cancel_url: `${origin}/?checkout=cancelled`,
   });
