@@ -2,7 +2,7 @@ import Link from 'next/link';
 
 const LINKS = [
   { href: '#components', label: 'Components' },
-  { href: 'https://www.botkelp.com/mcp?utm_source=demo&utm_medium=proof&utm_campaign=launch-dec', label: 'MCP' },
+  { href: '#get-scaffold', label: 'Get the scaffold' },
 ];
 
 export function Navbar() {

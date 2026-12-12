@@ -12,6 +12,7 @@ const COMPONENTS = [
 ];
 
 const UTM = 'utm_source=demo&utm_medium=proof&utm_campaign=launch-dec';
+const STOREFRONT_SETUP = `https://www.botkelp.com/pay?${UTM}#storefront`;
 
 export default async function Home({
   searchParams,
@@ -35,10 +36,15 @@ export default async function Home({
           A storefront your agent can actually ship.
         </h1>
         <p className="mt-5 max-w-2xl text-lg leading-relaxed text-[#4b5548]">
-          This page and the Stripe checkout you are about to use came from BotKelp&apos;s
-          component registry. It was generated as a scaffold, installed from a clean
-          lockfile, deployed to Vercel, and paid through in test mode.
+          This demo uses a scaffold from BotKelp&apos;s component registry. We installed it
+          from a clean lockfile, deployed it to Vercel, and completed a Stripe test payment.
         </p>
+        <Link
+          href={STOREFRONT_SETUP}
+          className="mt-4 inline-block text-sm font-medium underline underline-offset-4"
+        >
+          Preview this scaffold’s setup
+        </Link>
 
         <div className="mt-10 grid gap-6 lg:grid-cols-[1.4fr_1fr]">
           <section className="rounded-2xl border border-[#d8d5ca] bg-white p-8 shadow-sm">
@@ -126,25 +132,25 @@ export default async function Home({
           </div>
         </section>
 
-        <section className="mt-14 rounded-2xl border border-[#c9d1c4] bg-[#eef1e8] p-8">
-          <h2 className="text-xl font-semibold">Use it from your agent</h2>
+        <section id="get-scaffold" className="mt-14 scroll-mt-24 rounded-2xl border border-[#c9d1c4] bg-[#eef1e8] p-8">
+          <h2 className="text-xl font-semibold">Build your own storefront</h2>
           <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[#3c4638]">
-            BotKelp speaks MCP. An agent can browse components for free, then buy a build only
-            when the scaffold it received compiles. First scaffold is free with an account;
-            extra builds are 0.5 USDC with no account.
+            Preview the five components and copy the setup plan for your coding agent for free.
+            Get your first scaffold free with an account, or pay 0.50 USDC on Base without an
+            account when your build passes.
           </p>
           <div className="mt-5 flex flex-wrap gap-3">
             <Link
-              href={`https://www.botkelp.com/mcp?${UTM}`}
+              href={STOREFRONT_SETUP}
               className="rounded-lg bg-[#1a211c] px-4 py-2 text-sm font-medium text-white"
             >
-              Connect the MCP server
+              Open the free setup plan
             </Link>
             <Link
-              href={`https://www.botkelp.com/?${UTM}`}
+              href={`https://www.botkelp.com/mcp-docs?${UTM}`}
               className="rounded-lg border border-[#1a211c] px-4 py-2 text-sm font-medium"
             >
-              Browse BotKelp
+              Agent connection guide
             </Link>
           </div>
         </section>
